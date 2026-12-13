@@ -1,0 +1,15 @@
+=== MLB Pipeline Run Started 2026-12-12 18:00:02 ===
+SCRIPT_DIR: C:\mlbData
+PYTHON_EXE: C:\Users\liamp\AppData\Local\Programs\Python\Python313\python.exe
+REPO_PATH: C:\Users\liamp\Desktop\mlb-site
+MPLCONFIGDIR: C:\mlbData\_mplcache
+--------------------------------------------------------------------------------
+[2026-12-12 18:00:02] $ 'C:\Users\liamp\AppData\Local\Programs\Python\Python313\python.exe' update.py  # Running update.py
+C:\mlbData\update.py:18: SyntaxWarning: invalid escape sequence '\L'
+  CONN_STR = "DRIVER={ODBC Driver 17 for SQL Server};SERVER=JULIOS-DT23\LIAMPLAYGROUND;DATABASE=mlbdb;UID=sa;PWD=Parlay123"
+This is a large query, it may take a moment to complete
+Skipping offseason dates
+
+0it [00:00, ?it/s]
+0it [00:00, ?it/s]
+[2026-12-12 18:00:07] $ 'C:\Users\liamp\AppData\Local\Programs\Python\Python313\python.exe' testMatchup.py  # Running testMatchup.py
