@@ -108,3 +108,28 @@ Top props page saved to: C:\Users\liamp\Desktop\mlb-site\top_props.html
 [2026-12-26 02:01:00] $ 'C:\Users\liamp\AppData\Local\Programs\Python\Python313\python.exe' slate.py  # Running slate.py
 Slate page generated successfully.
 [2026-12-26 02:01:01] $ 'C:\Users\liamp\AppData\Local\Programs\Python\Python313\python.exe' index_page.py  # Running index_page.py
+✅ HTML saved to C:\Users\liamp\Desktop\mlb-site\index.html
+--------------------------------------------------------------------------------
+Pushing updated HTML files to GitHub Pages...
+[2026-12-26 02:03:14] $ 'C:\Users\liamp\AppData\Local\Programs\Git\cmd\git.exe' add .  # git add .
+[2026-12-26 02:03:16] $ 'C:\Users\liamp\AppData\Local\Programs\Git\cmd\git.exe' commit -m 'Auto update HTMLs'  # git commit
+[main 56c18752] Auto update HTMLs
+ Committer: Liam Passi <Liamp@dorasnaturals.net>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 3 files changed, 317 insertions(+), 72 deletions(-)
+ create mode 100644 _logs/run_20261226_020002.log
+[2026-12-26 02:03:18] $ 'C:\Users\liamp\AppData\Local\Programs\Git\cmd\git.exe' push  # git push
+To https://github.com/youngfinito/mlb-site.git
+   52844763..56c18752  main -> main
+FAILED scripts: update.py, testMatchup.py, pitcherMatchup.py, kPred.py, NRFI.py
+=== MLB Pipeline Run Finished 2026-12-26 02:03:24 ===
